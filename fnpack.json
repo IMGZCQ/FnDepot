@@ -162,6 +162,43 @@
         }
       }
     },
+  "Restic-Backup": {
+    "display_name": "Restic Backup",
+    "desc": "Restic Backup 是一款基于 Restic 核心打造的可视化备份应用，为飞牛 NAS 提供仓库式加密备份与还原能力。<br>应用支持本地目录、SSH/SFTP 及多种兼容对象存储，以备份仓库、备份任务和快照的形式，高效完成备份规划、执行、检查与还原。<br>• 仓库式加密备份：连接本地或远端 Restic 仓库<br>• 备份任务：支持手动执行、定时计划、后台运行与快照上限<br>• 快照管理：浏览目录、搜索路径、选择性还原及下载单个文件<br>• 仓库维护：完整性检查、旧快照清理与空间回收<br>• 运行提醒：健康状态、逾期提醒及 Webhook 通知<br>• Vue 3 界面：适配桌面端与移动端操作",
+    "platform": [
+      "all"
+    ],
+    "categories": [
+      "系统工具"
+    ],
+    "icon_url": "https://fndepot.imcq.top/restic/ICON.PNG",
+    "preview_urls": [
+      "https://fndepot.imcq.top/restic/1.webp",
+      "https://fndepot.imcq.top/restic/2.webp",
+      "https://fndepot.imcq.top/restic/3.webp",
+      "https://fndepot.imcq.top/restic/4.webp",
+      "https://fndepot.imcq.top/restic/5.webp"
+    ],
+    "readme_url": "https://github.com/IMGZCQ/restic-backup/blob/main/README.md",
+    "bug_report_url": "https://github.com/IMGZCQ/restic-backup",
+    "maintainer": "米恋泥",
+    "maintainer_url": "https://github.com/IMGZCQ/restic-backup",
+    "distributor": "米恋泥",
+    "distributor_url": "https://fndesk.imcq.top",
+    "run_as": "root",
+    "install_type": "",
+    "is_docker": false,
+    "releases": {
+      "0.2.27": {
+        "changelog": "新增快照详情与只读文件浏览器，支持目录懒加载和路径搜索。<br>支持从快照中选择文件或文件夹还原，并可直接下载单个文件。<br>新增备份任务、定时计划、快照上限、健康提醒和 Webhook 通知。<br>新增完整性检查、旧快照清理与空间回收。<br>FPK 与 MPK 使用 root 运行，避免备份目录权限受限。",
+        "packages": {
+          "all": {
+            "download_url": "https://fndesk.imcq.top/?url=restic_FPK"
+          }
+        }
+      }
+    }
+  },
     "Cloudflare-QT": {
       "display_name": "Cloudflare快捷隧道",
       "desc": "`🚀 史上最快最便捷让你10秒内建立穿透隧道<br> ✨ 无需注册Cloudflare账号、无需申请API密钥和Token<br> 👶 简直是小白的福音、开发者的调试利器<br> 🔗 一键为任意本地本地服务暴露到公网快速访问<br> 🌐 由 Cloudflare 自动分配公网域名<br> 📋 支持多隧道管理、开机自动启动、实时日志查看`",
