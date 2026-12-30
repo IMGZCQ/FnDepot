@@ -227,7 +227,7 @@
       "install_type": "",
       "is_docker": false,
       "releases": {
-        "0.6.6": {
+        "0.6.8": {
           "changelog": " • 新增 SRV.US 隧道：免装 ssh、免配密钥，公网域名可固定不变<br>• 快捷隧道被 Cloudflare 限流时自动切换 SRV.US，全程无需手动操作<br>• 修复暂停/重连或换钥失败时操作不响应、隧道未恢复、保存失败配置未回滚等问题",
           "packages": {
             "all": {
